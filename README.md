@@ -13,14 +13,21 @@ Bu rehber, Veri Yapıları dersi kapsamında verilen ödevlerin GitHub organizas
 </div>
 
 ---
-
 ### 💡 GitHub'a Yeni Başlayanlar İçin Önemli Not
-Eğer Git ve GitHub komutlarına (`clone`, `add`, `commit`, `push`) yabancıysanız, sürece başlamadan önce aşağıdaki ücretsiz BTK Akademi eğitimini tamamlamanız şiddetle tavsiye edilir. Bu eğitim, tüm adımları daha kolay anlamanıza yardımcı olacaktır.
+Eğer Git ve GitHub komutlarına (`clone`, `add`, `commit`, `push`) yabancıysanız, sürece başlamadan önce aşağıdaki ücretsiz kaynaklardan yararlanmanız şiddetle tavsiye edilir. Bu eğitimler, tüm adımları daha kolay anlamanıza yardımcı olacaktır.
 
 <div align="center">
   <a href="https://www.btkakademi.gov.tr/portal/course/versiyon-kontrolleri-git-ve-github-19439" target="_blank">
     <img src="https://img.shields.io/badge/BTK_Akademi-Git_ve_GitHub_Eğitimi-00BFFF?style=for-the-badge&logo=git&logoColor=white" alt="BTK Akademi Git ve GitHub Eğitimi"/>
   </a>
+  <br><br>
+  <a href="https://www.youtube.com/watch?v=Kqr_Du5fgfs&list=PLh9tR6B_Q32rDSbSaN7Xw9Geba0Va7kpd" target="_blank">
+    <img src="https://img.shields.io/badge/YouTube-Video_Serisi-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube Git ve GitHub Video Serisi"/>
+  </a>
+</div>
+
+<div align="center">
+  <sub>👆 Yukarıdaki kaynaklardan GitHub kullanımını detaylıca öğrenebilirsiniz</sub>
 </div>
 
 ---
